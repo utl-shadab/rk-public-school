@@ -1,0 +1,16 @@
+<svg width="1280" height="760" viewBox="0 0 1280 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1280" height="760" rx="40" fill="#F4EFE5"/>
+<rect x="122" y="118" width="1036" height="528" rx="32" fill="#FFFDF8"/>
+<rect x="186" y="190" width="908" height="84" rx="18" fill="#16344F"/>
+<path d="M272 504H1008V602H272V504Z" fill="#D88F42"/>
+<path d="M222 504H1058L1130 602H150L222 504Z" fill="#B96B34"/>
+<circle cx="388" cy="418" r="58" fill="#E8C9A3"/>
+<circle cx="544" cy="418" r="58" fill="#9CCACE"/>
+<circle cx="700" cy="418" r="58" fill="#E8C9A3"/>
+<circle cx="856" cy="418" r="58" fill="#9CCACE"/>
+<rect x="336" y="478" width="104" height="80" rx="18" fill="#FFFFFF"/>
+<rect x="492" y="478" width="104" height="80" rx="18" fill="#FFFFFF"/>
+<rect x="648" y="478" width="104" height="80" rx="18" fill="#FFFFFF"/>
+<rect x="804" y="478" width="104" height="80" rx="18" fill="#FFFFFF"/>
+<text x="176" y="696" fill="#16344F" font-family="Arial, sans-serif" font-size="38" font-weight="700">Assembly and Stage Culture</text>
+</svg>

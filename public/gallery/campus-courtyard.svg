@@ -1,0 +1,15 @@
+<svg width="1280" height="760" viewBox="0 0 1280 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1280" height="760" rx="40" fill="#F6EFE4"/>
+<path d="M0 108C151 42 280 30 459 82C613 126 724 156 921 116C1065 87 1187 83 1280 111V0H0V108Z" fill="#F2D9BA"/>
+<rect x="150" y="218" width="978" height="366" rx="28" fill="#FFF9F2"/>
+<rect x="192" y="262" width="894" height="278" rx="20" fill="#E5F1EF"/>
+<path d="M230 540L358 404H922L1050 540H230Z" fill="#CFDDD9"/>
+<rect x="323" y="316" width="140" height="140" rx="16" fill="#FFFFFF"/>
+<rect x="493" y="316" width="140" height="140" rx="16" fill="#FFFFFF"/>
+<rect x="663" y="316" width="140" height="140" rx="16" fill="#FFFFFF"/>
+<rect x="833" y="316" width="140" height="140" rx="16" fill="#FFFFFF"/>
+<path d="M130 610C235 570 391 555 551 585C747 622 904 630 1157 592V760H130V610Z" fill="#18415A"/>
+<circle cx="1060" cy="168" r="52" fill="#D88F42" fill-opacity=".22"/>
+<circle cx="222" cy="144" r="34" fill="#0F6A78" fill-opacity=".16"/>
+<text x="180" y="666" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="38" font-weight="700">Morning Campus Courtyard</text>
+</svg>

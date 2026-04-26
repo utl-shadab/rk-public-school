@@ -1,0 +1,13 @@
+export { AboutPreviewSection } from "./about-preview-section";
+export { AcademicsOverviewSection } from "./academics-overview-section";
+export { ClassSystemSection } from "./class-system-section";
+export { ContactCtaSection } from "./contact-cta-section";
+export { DocumentSystemSection } from "./document-system-section";
+export { FaqSection } from "./faq-section";
+export { FacilitiesSection } from "./facilities-section";
+export { GalleryPreviewSection } from "./gallery-preview-section";
+export { HeroSection } from "./hero-section";
+export { NoticeBoardSection } from "./notice-board-section";
+export { ParentDeskSection } from "./parent-desk-section";
+export { TestimonialsSection } from "./testimonials-section";
+export { WhyChooseUsSection } from "./why-choose-us-section";

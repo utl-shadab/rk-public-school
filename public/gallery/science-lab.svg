@@ -1,0 +1,12 @@
+<svg width="960" height="760" viewBox="0 0 960 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="960" height="760" rx="36" fill="#F4EFE6"/>
+<rect x="88" y="100" width="784" height="560" rx="28" fill="#FFFDF9"/>
+<rect x="132" y="150" width="696" height="70" rx="16" fill="#DDEBE8"/>
+<rect x="132" y="510" width="696" height="102" rx="20" fill="#173B54"/>
+<path d="M258 246H330V336L384 430C390 440 383 454 371 454H217C205 454 198 440 204 430L258 336V246Z" fill="#0F6A78"/>
+<path d="M450 246H522V346L566 430C572 441 564 454 552 454H420C408 454 400 441 406 430L450 346V246Z" fill="#D88F42"/>
+<path d="M640 246H712V322L764 430C770 441 762 454 750 454H602C590 454 582 441 588 430L640 322V246Z" fill="#88B9BF"/>
+<circle cx="690" cy="190" r="28" fill="#0F6A78" fill-opacity=".18"/>
+<circle cx="744" cy="186" r="16" fill="#D88F42" fill-opacity=".28"/>
+<text x="120" y="704" fill="#16344F" font-family="Arial, sans-serif" font-size="34" font-weight="700">Practical Science Lab</text>
+</svg>
